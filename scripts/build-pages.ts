@@ -94,7 +94,7 @@ for (const [path, page] of Object.entries(PAGES)) {
 
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${Object.keys(PAGES).map(path => `  <url><loc>${SITE_URL}${path === '/' ? '/' : `${path}/`}</loc>${['/services', '/portfolio', '/guides/childrens-book-illustration', ...BOOK_PROJECTS.map(book => book.path)].includes(path) ? '<lastmod>2026-11-04</lastmod>' : ''}</url>`).join('\n')}
+${Object.keys(PAGES).map(path => `  <url><loc>${SITE_URL}${path === '/' ? '/' : `${path}/`}</loc>${['/services', AUTHOR_GUIDE_PATH].includes(path) ? '<lastmod>2026-12-01</lastmod>' : ['/portfolio', ...BOOK_PROJECTS.map(book => book.path)].includes(path) ? '<lastmod>2026-11-04</lastmod>' : ''}</url>`).join('\n')}
 </urlset>\n`);
 
 const notFound = template

@@ -34,7 +34,7 @@ export const PAGES: Record<string, { title: string; heading: string; description
     summary: 'Tell us about your story, intended age group, illustration style, page count, and timeline. Email hello@sourceiistudio.com to discuss your project.',
   },
   ...Object.fromEntries(BOOK_PROJECTS.map(book => [book.path, { title: `${book.title} | Illustration by Sadiqa Akhter`, heading: book.title, description: `Explore ${book.title}: cover illustration by Sadiqa Akhter, character and composition notes, and related children’s book design services.`, summary: `Selected published book cover. Illustrator: Sadiqa Akhter.${book.author ? ` Author: ${book.author}.` : ''}` }])),
-  [AUTHOR_GUIDE_PATH]: { title: 'Children’s Book Illustration: Costs & Planning Guide', heading: 'Your children’s book illustration guide', description: 'Plan your children’s book with illustrator Sadiqa Akhter: costs, timelines, manuscript preparation, revisions, artwork rights, covers and KDP formatting.', summary: 'Practical advice from Source II Studio to help you prepare your story, choose an illustration style, and discuss your project scope.' },
+  [AUTHOR_GUIDE_PATH]: { title: 'How to Hire a Children’s Book Illustrator | Source II Studio', heading: 'How to Hire a Children’s Book Illustrator', description: 'Learn what to send a children’s book illustrator, what affects your quote, and how to agree on revisions, artwork rights, and final files.', summary: 'Practical advice from Source II Studio to help you prepare your story, choose an illustration style, and discuss your project scope.' },
 };
 
 export const STUDIO_SCHEMA = {
