@@ -24,9 +24,9 @@ export default function ColoringBooks() {
       <div className="grid gap-10 md:grid-cols-2 items-start">
         {books.map(book => (
           <article key={book.slug} id={book.slug} aria-labelledby={book.slug + '-title'}>
-            <img className="w-full rounded-2xl aspect-[3/2] object-cover" src={`/images/shop/${book.slug}-cover.webp`}
+            <img className="w-full rounded-2xl object-contain" src={`/images/shop/${book.slug}-cover.webp`}
               alt={book.title + ' cover and sample artwork'} />
-            <h2 id={book.slug + '-title'} className="text-2xl font-bold mt-5 mb-2">{book.title}</h2>
+            <h2 id={book.slug + '-title'} className="text-2xl font-bold mt-5 mb-2 text-center">{book.title}</h2>
             {book.series && <p>{book.series}</p>}
             <p>By Sadiqa Akhter</p>
             <p className="my-4">{book.description}</p>
