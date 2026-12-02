@@ -29,6 +29,7 @@ const Portfolio = routeComponent(() => import('./components/Portfolio'));
 const Services = routeComponent(() => import('./components/Services'));
 const About = routeComponent(() => import('./components/About'));
 const BookProject = routeComponent(() => import('./components/BookProject'));
+const ColoringBooks = routeComponent(() => import('./components/ColoringBooks'));
 const AuthorGuide = routeComponent(() => import('./components/AuthorGuide'));
 const Contact = routeComponent(() => import('./components/Contact'));
 
@@ -38,6 +39,7 @@ export async function preloadEntryRoute(pathname: string) {
     case '/portfolio': return Portfolio.preload();
     case '/services': return Services.preload();
     case '/about': return About.preload();
+    case '/coloring-books': return ColoringBooks.preload();
     case '/contact': return Contact.preload();
     case AUTHOR_GUIDE_PATH: return AuthorGuide.preload();
     default: if (BOOK_PROJECTS.some(book => book.path === path)) return BookProject.preload();
@@ -58,6 +60,7 @@ const NAV_LINKS = [
   { label: 'Services', to: '/services' },
   { label: 'Portfolio', to: '/portfolio' },
   { label: 'About', to: '/about' },
+  { label: 'Shop', to: '/coloring-books' },
   { label: 'Contact', to: '/contact' },
 ];
 
@@ -203,6 +206,7 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/portfolio" element={<Portfolio />} />
+            <Route path="/coloring-books" element={<ColoringBooks />} />
             <Route path="/contact" element={<Contact />} />
             {BOOK_PROJECTS.map(book => <Route key={book.path} path={book.path} element={<BookProject path={book.path} />} />)}
             <Route path={AUTHOR_GUIDE_PATH} element={<AuthorGuide />} />

@@ -27,6 +27,12 @@ export const PAGES: Record<string, { title: string; heading: string; description
     description: "Meet Sadiqa Akhter, children's book illustrator and founder of Source II Studio, and the team behind our illustration and publishing work.",
     summary: "Source II Studio is founded by children's book illustrator Sadiqa Akhter. Our team supports authors and publishers with character design, picture-book illustrations, covers, and publishing layouts.",
   },
+  '/coloring-books': {
+    title: 'Cute Penguin Coloring Book PDF for Kids | Source II Studio',
+    heading: 'Coloring Books',
+    description: 'Preview the Cute Penguin Coloring Book, a $5 USD printable PDF for kids ages 4–8 by Sadiqa Akhter.',
+    summary: 'Printable coloring books by Sadiqa Akhter, starting with the Cute Penguin Coloring Book.',
+  },
   '/contact': {
     title: "Contact a Children's Book Illustrator | Source II Studio",
     heading: 'Discuss Your Book Project',
