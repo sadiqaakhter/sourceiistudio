@@ -33,6 +33,12 @@ export const PAGES: Record<string, { title: string; heading: string; description
     description: 'Browse Talewhims printable coloring books in PDF format. Preview sample pages and explore designs to print and color at home.',
     summary: 'Browse printable PDF coloring books by Sadiqa Akhter and preview sample pages.',
   },
+  '/ugc-ads': {
+    title: 'UGC Video Ads & Product Video Production | Source II Studio',
+    heading: 'UGC Video Ads',
+    description: 'Explore UGC-style video ads, product demonstrations and short-form video production for brands, e-commerce and social media.',
+    summary: 'Discover creator-style video advertising for TikTok, Instagram Reels, YouTube Shorts and paid social campaigns.',
+  },
   '/contact': {
     title: "Contact a Children's Book Illustrator | Source II Studio",
     heading: 'Discuss Your Book Project',
