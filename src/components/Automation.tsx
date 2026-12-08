@@ -39,6 +39,25 @@ export default function Automation() {
           </article>
         </div>
       </section>
+      <section id="youtube-video-samples" className="mt-14" aria-labelledby="youtube-samples-heading">
+        <h2 id="youtube-samples-heading" className="text-3xl font-bold mb-6">YouTube Video Samples</h2>
+        <div className="grid gap-6 md:grid-cols-2">
+          <figure>
+            <video aria-labelledby="book-promo-title" className="aspect-video w-full rounded-2xl bg-black" controls playsInline preload="metadata">
+              <source src="/videos/book-promo-sample.mp4" type="video/mp4" />
+              <a href="/videos/book-promo-sample.mp4">Open the book promo video</a>
+            </video>
+            <figcaption id="book-promo-title" className="mt-3 text-xl font-bold">Book Promo</figcaption>
+          </figure>
+          <figure>
+            <video aria-labelledby="cartoon-sample-title" className="aspect-video w-full rounded-2xl bg-black" controls playsInline preload="metadata">
+              <source src="/videos/3d-cartoon-sample.mp4" type="video/mp4" />
+              <a href="/videos/3d-cartoon-sample.mp4">Open the 3D cartoon video</a>
+            </video>
+            <figcaption id="cartoon-sample-title" className="mt-3 text-xl font-bold">3D Cartoon for YouTube</figcaption>
+          </figure>
+        </div>
+      </section>
       <section id="ugc-ads" className="mt-14" aria-labelledby="ugc-heading">
         <h2 id="ugc-heading" className="text-3xl font-bold mb-3">UGC Video Ads</h2>
         <p className="mb-6">Watch short-form ad samples for product campaigns and social media.</p>
