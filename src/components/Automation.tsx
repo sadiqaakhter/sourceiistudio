@@ -59,6 +59,28 @@ export default function Automation() {
           ))}
         </div>
       </section>
+      <section id="youtube-automation" className="mt-14" aria-labelledby="youtube-heading">
+        <h2 id="youtube-heading" className="text-3xl font-bold mb-3">AI YouTube Automation</h2>
+        <p className="mb-6">Two sample workflows for planning, producing, and publishing YouTube videos.</p>
+        <div className="grid gap-6 md:grid-cols-2">
+          <article className="rounded-2xl border border-studio-ink/15 bg-white p-5">
+            <h3 className="mb-4 text-xl font-bold">YouTube Shorts workflow</h3>
+            <ol className="list-decimal space-y-2 pl-5">
+              <li>Turn an approved product brief into a short script, shot list, and caption draft.</li>
+              <li>Match the script to approved footage and prepare the vertical edit.</li>
+              <li>Review the video and captions, then queue the approved Short for publishing.</li>
+            </ol>
+          </article>
+          <article className="rounded-2xl border border-studio-ink/15 bg-white p-5">
+            <h3 className="mb-4 text-xl font-bold">Long-form explainer workflow</h3>
+            <ol className="list-decimal space-y-2 pl-5">
+              <li>Use source notes to draft an outline, narration, and visual plan.</li>
+              <li>Prepare voiceover, captions, thumbnail options, and YouTube chapters.</li>
+              <li>Fact-check the script and review the final edit before scheduling the upload.</li>
+            </ol>
+          </article>
+        </div>
+      </section>
       <section id="ugc-ads" className="mt-14" aria-labelledby="ugc-heading">
         <h2 id="ugc-heading" className="text-3xl font-bold mb-3">UGC Video Ads</h2>
         <p className="mb-6">Watch short-form ad samples for product campaigns and social media.</p>
