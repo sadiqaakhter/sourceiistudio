@@ -1,3 +1,4 @@
+import { NAV_LINKS } from '../src/navigation';
 // Generate readable HTML and direct-entry pages for the existing React routes.
 // All visitors receive the same content; React replaces this fallback when loaded.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';

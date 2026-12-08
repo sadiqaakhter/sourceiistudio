@@ -1,3 +1,4 @@
+import { NAV_LINKS } from './navigation';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
