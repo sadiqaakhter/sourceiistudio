@@ -27,6 +27,12 @@ export const PAGES: Record<string, { title: string; heading: string; description
     description: "Meet Sadiqa Akhter, children's book illustrator and founder of Source II Studio, and the team behind our illustration and publishing work.",
     summary: "Source II Studio is founded by children's book illustrator Sadiqa Akhter. Our team supports authors and publishers with character design, picture-book illustrations, covers, and publishing layouts.",
   },
+  '/ai-automation': {
+    title: 'AI Automation & UGC Video Ads | Source II Studio',
+    heading: 'AI Automation',
+    description: 'Explore WhatsApp order workflows, CRM follow-ups, voice agents, and short-form UGC ad samples from Source II Studio.',
+    summary: 'AI automation for repetitive business tasks and short-form UGC videos for product campaigns.',
+  },
   '/coloring-books': {
     title: 'Printable Coloring Books & PDF Downloads | Source II Studio',
     heading: 'Coloring Books',
