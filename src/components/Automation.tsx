@@ -58,6 +58,33 @@ export default function Automation() {
           </figure>
         </div>
       </section>
+      <section id="youtube-thumbnail-design" className="mt-14" aria-labelledby="thumbnail-heading">
+        <h2 id="thumbnail-heading" className="text-3xl font-bold mb-3">YouTube Thumbnail Design</h2>
+        <p className="mb-6">Custom thumbnails for YouTube episodes, with clear titles and artwork that reads at small sizes.</p>
+        <figure className="max-w-3xl">
+          <img src="/images/automation/chicken-and-banana-thumbnail.webp" alt="Chicken and Banana cartoon characters beside the episode title on a colorful TaleWhims thumbnail" width="1280" className="w-full rounded-2xl" loading="lazy" />
+          <figcaption className="mt-3 font-bold">Chicken &amp; Banana · TaleWhims</figcaption>
+        </figure>
+      </section>
+      <section id="book-promotion-social-posts" className="mt-14" aria-labelledby="book-posts-heading">
+        <h2 id="book-posts-heading" className="text-3xl font-bold mb-3">Book Promotion Social Posts</h2>
+        <p className="mb-6">Social media designs for TaleWhims coloring books, using cover mockups and campaign artwork.</p>
+        <div className="grid grid-cols-2 gap-5 lg:grid-cols-4">
+          {[
+            ['cute-girl', 'Cute Girl'],
+            ['fire-breathing-dragon', 'The Fire-Breathing Dragon'],
+            ['farm-friends', 'Farm Friends'],
+            ['cute-penguin', 'Cute Penguin'],
+          ].map(([slug, title]) => (
+            <figure key={slug}>
+              <a className="block" href={`/images/automation/${slug}-promo.webp`} aria-label={`View ${title} promotional artwork at full size`}>
+                <img src={`/images/automation/${slug}-promo.webp`} alt={`${title} coloring book promotional post`} width="700" height="933" className="w-full rounded-2xl" loading="lazy" />
+              </a>
+              <figcaption className="mt-3 font-bold">{title}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
       <section id="ugc-ads" className="mt-14" aria-labelledby="ugc-heading">
         <h2 id="ugc-heading" className="text-3xl font-bold mb-3">UGC Video Ads</h2>
         <p className="mb-6">Watch short-form ad samples for product campaigns and social media.</p>
