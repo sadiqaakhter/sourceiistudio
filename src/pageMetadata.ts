@@ -30,8 +30,8 @@ export const PAGES: Record<string, { title: string; heading: string; description
   '/ai-automation': {
     title: 'AI Automation & UGC Video Ads | Source II Studio',
     heading: 'AI Automation',
-    description: 'Explore WhatsApp order workflows, CRM follow-ups, voice agents, and short-form UGC ad samples from Source II Studio.',
-    summary: 'AI automation for repetitive business tasks and short-form UGC videos for product campaigns.',
+    description: 'Explore social media reels, YouTube automation, voice agents, and UGC ad samples from Source II Studio.',
+    summary: 'AI workflows for social media reels and YouTube videos, voice agents, and short-form UGC ads.',
   },
   '/coloring-books': {
     title: 'Printable Coloring Books & PDF Downloads | Source II Studio',
