@@ -57,15 +57,7 @@ function NotFound() {
   </section>;
 }
 
-const NAV_LINKS = [
-  { label: 'Home', to: '/' },
-  { label: 'Services', to: '/services' },
-  { label: 'Portfolio', to: '/portfolio' },
-  { label: 'About', to: '/about' },
-  { label: 'AI Automation', to: '/ai-automation' },
-  { label: 'Shop', to: '/coloring-books' },
-  { label: 'Contact', to: '/contact' },
-];
+
 
 function Navbar() {
   const location = useLocation();
