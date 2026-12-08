@@ -113,7 +113,8 @@ function Navbar() {
               <Link
                 key={link.to}
                 to={link.to}
-                className={`relative px-3.5 py-1.5 text-[15px] font-mono font-bold uppercase tracking-widest transition-colors duration-200 rounded-lg ${
+                aria-current={isActive ? 'page' : undefined}
+                className={`relative px-2.5 xl:px-3.5 py-1.5 text-[13px] xl:text-[15px] font-mono font-bold uppercase tracking-wide xl:tracking-widest whitespace-nowrap transition-colors duration-200 rounded-lg ${
                   isActive
                     ? 'text-studio-accent'
                     : 'text-studio-ink/60 hover:text-studio-accent hover:bg-studio-accent/5'
@@ -159,7 +160,7 @@ function Navbar() {
 
 
 
-            className="fixed top-[5rem] left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-sm bg-studio-bg/90 backdrop-blur-2xl border border-white/20 shadow-[0_16px_48px_rgba(44,36,33,0.12)] rounded-2xl p-4 flex flex-col gap-1"
+            className="lg:hidden fixed top-[5rem] left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-sm bg-studio-bg/90 backdrop-blur-2xl border border-white/20 shadow-[0_16px_48px_rgba(44,36,33,0.12)] rounded-2xl p-4 flex flex-col gap-1"
           >
             {NAV_LINKS.map((link) => {
               const isActive = currentPath === link.to;
@@ -167,6 +168,7 @@ function Navbar() {
                 <Link
                   key={link.to}
                   to={link.to}
+                aria-current={isActive ? 'page' : undefined}
                   className={`px-4 py-3 text-[15px] font-mono font-bold uppercase tracking-widest rounded-xl transition-colors ${
                     isActive
                       ? 'text-studio-accent bg-studio-accent/8'

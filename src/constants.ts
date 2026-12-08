@@ -86,7 +86,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         icon: "BookOpen",
         images: [
           "/images/services/children-books1.jpg",
-          "/images/services/children-books2.png",
+          "/images/services/children-books2.webp",
           "/images/services/children-books3.jpg",
           "/images/services/children-books4.jpg",
           "/images/services/children-books5.jpg",
@@ -97,11 +97,11 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         description: "Sequential storytelling with dynamic visual impact.",
         icon: "Image",
         images: [
-          "/images/services/comics1.jpg",
+          "/images/services/comics1.webp",
           "/images/services/comics2.jpg",
           "/images/services/comics3.jpg",
           "/images/services/comics4.jpg",
-          "/images/services/comics5.jpg",
+          "/images/services/comics5.webp",
           "/images/services/comics6.jpg",
         ]
       },
@@ -180,7 +180,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
         icon: "Compass",
         images: [
           "/images/services/author-guide1.png",
-          "/images/services/author-guide2.png",
+          "/images/services/author-guide2.webp",
         ]
       },
       {
@@ -206,10 +206,10 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 
 export const PORTFOLIO_PAGES = [
   "/images/portfolio/page-1.jpg",
-  "/images/portfolio/page-2.png",
+  "/images/portfolio/page-2.webp",
   "/images/portfolio/page-3.jpg",
   "/images/portfolio/page-4.jpg",
-  "/images/portfolio/page-5.png",
+  "/images/portfolio/page-5.webp",
   "/images/portfolio/page-6.jpg",
   "/images/portfolio/page-7.jpg",
   "/images/portfolio/page-8.jpg",

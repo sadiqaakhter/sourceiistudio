@@ -43,14 +43,14 @@ export default function Automation() {
         <h2 id="youtube-samples-heading" className="text-3xl font-bold mb-6">YouTube Video Samples</h2>
         <div className="grid gap-6 md:grid-cols-2">
           <figure>
-            <video aria-labelledby="book-promo-title" className="aspect-video w-full rounded-2xl bg-black" controls playsInline preload="metadata">
+            <video aria-labelledby="book-promo-title" className="aspect-video w-full rounded-2xl bg-black" controls playsInline preload="none">
               <source src="/videos/book-promo-sample.mp4" type="video/mp4" />
               <a href="/videos/book-promo-sample.mp4">Open the book promo video</a>
             </video>
             <figcaption id="book-promo-title" className="mt-3 text-xl font-bold">Book Promo</figcaption>
           </figure>
           <figure>
-            <video aria-labelledby="cartoon-sample-title" className="aspect-video w-full rounded-2xl bg-black" controls playsInline preload="metadata">
+            <video aria-labelledby="cartoon-sample-title" className="aspect-video w-full rounded-2xl bg-black" controls playsInline preload="none">
               <source src="/videos/3d-cartoon-sample.mp4" type="video/mp4" />
               <a href="/videos/3d-cartoon-sample.mp4">Open the 3D cartoon video</a>
             </video>
