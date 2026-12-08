@@ -1,6 +1,5 @@
 const services = [
   ['Social Media Reels', 'Turn product briefs into vertical reels with hooks, scripts, and captions for Instagram and TikTok.'],
-  ['Voice agents', 'Answer common questions and route callers to your team when they need help.'],
 ];
 
 const samples = ['tqXGGlt_ZlU', 'OZh7zZvFkpc', 'lAS_RFZANlw'];
@@ -9,8 +8,8 @@ export default function Automation() {
   return (
     <div className="studio-inner mx-auto max-w-6xl px-6 pb-20 pt-28">
       <h1 className="text-4xl font-bold mb-4">AI Automation</h1>
-      <p className="mb-8">Explore voice agents for customer inquiries and AI workflows for producing social media reels and YouTube videos.</p>
-      <div className="grid gap-5 md:grid-cols-2">
+      <p className="mb-8">Explore AI workflows for producing social media reels and YouTube videos.</p>
+      <div className="grid gap-5">
         {services.map(([name, description]) => (
           <article key={name} className="rounded-2xl border border-studio-ink/15 p-5">
             <h2 className="text-xl font-bold mb-2">{name}</h2>
