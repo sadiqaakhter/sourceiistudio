@@ -10,9 +10,9 @@ export const PAGES: Record<string, { title: string; heading: string; description
     summary: "Source II Studio is founded by children's book illustrator Sadiqa Akhter. We help authors and publishers worldwide bring picture books to life with expressive characters, story illustrations, book covers, and publishing layouts.",
   },
   '/services': {
-    title: "Children’s Book Design & Illustration | Source II Studio",
+    title: "Hire a Children’s Book Illustrator | Source II Studio",
     heading: 'Children’s Book Design & Illustration Services',
-    description: "Children’s book design and illustration by Source II Studio: picture book artwork, character design, cover design and Amazon KDP formatting for authors.",
+    description: "Hire Sadiqa Akhter for children’s picture book illustration, character design, book covers, and Amazon KDP formatting. Request a quote for your manuscript.",
     summary: 'Children’s book illustration, character design, book cover design, and Amazon KDP formatting for authors and publishers. Explore creative support from your first sketch to your finished book.',
   },
   '/portfolio': {
